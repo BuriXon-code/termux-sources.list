@@ -1,6 +1,6 @@
 # Official mirrors
 
-Total: 161
+Total: 162
 
 - `deb https://packages.termux.dev/apt/termux-main stable main`
 - `deb https://packages.termux.dev/apt/termux-root root stable`
@@ -163,3 +163,4 @@ Total: 161
 - `deb https://mirrors.nju.edu.cn/termux/apt/termux-root root stable`
 - `deb https://mirrors.krnk.org/apt/termux/termux-main stable main`
 - `deb https://mirrors.sdu.edu.cn/termux/termux-x11 x11 main`
+- `deb https://mirrors.cernet.edu.cn/termux/apt/termux-root root stable`
