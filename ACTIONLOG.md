@@ -13,6 +13,23 @@ Detailed information can be found below (newer first):
 
 ---
 
+## 2026-11-29 20:30:03 RANDOM
+
++ random-check selected=5 of total=368
+
++ URLs:
+
+		deb https://packages-cf.termux.dev/apt/termux-x11 x11 main
+		deb https://easycli.sh/termux/termux-x11 x11 main
+		deb https://mirror.iscas.ac.cn/termux/apt/termux-main stable main
+		deb https://mirror.sunred.org/termux/termux-main stable main
+		deb https://mirror.aarnet.edu.au/pub/termux stable main
+
++ write : all=262 official=163 unofficial=96 science=7 games=7 unstable=7 glibc=3 x11=69 root=74 mode=random
+
++ commit
+
+
 ## 2026-11-29 20:05:01 PUSH
 
 + push
