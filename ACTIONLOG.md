@@ -13,6 +13,23 @@ Detailed information can be found below (newer first):
 
 ---
 
+## 2026-11-29 09:30:07 RANDOM
+
++ random-check selected=5 of total=368
+
++ URLs:
+
+		deb https://termux.mentality.rip/termux-x11 x11 main
+		deb https://mirrors.sustech.edu.cn/termux/apt/termux-unstable unstable main
+		deb https://termux.nibbles.dogpoo.club/termux-x11 x11 main
+		deb https://mirror.polido.pt/termux/termux-main stable main
+		deb https://is.mirror.flokinet.net/termux/termux-x11 x11 main
+
++ write : all=263 official=163 unofficial=97 science=7 games=7 unstable=7 glibc=3 x11=69 root=74 mode=random
+
++ commit
+
+
 ## 2026-11-29 09:00:07 RANDOM
 
 + random-check selected=5 of total=368
