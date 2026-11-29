@@ -1,6 +1,6 @@
 # Official mirrors
 
-Total: 162
+Total: 161
 
 - `deb https://packages.termux.dev/apt/termux-main stable main`
 - `deb https://packages.termux.dev/apt/termux-root root stable`
@@ -121,7 +121,6 @@ Total: 162
 - `deb https://tmx.xvx.my.id/apt/termux-main stable main`
 - `deb https://mirrors.krnk.org/apt/termux/termux-root root stable`
 - `deb https://repository.su/termux/termux-root root stable`
-- `deb https://repository.su/termux/termux-main stable main`
 - `deb https://mirrors.aliyun.com/termux/termux-root root stable`
 - `deb https://mirrors.aliyun.com/termux/termux-main stable main`
 - `deb https://mirror.rinarin.dev/termux/termux-root root stable`
