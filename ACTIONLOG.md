@@ -13,6 +13,23 @@ Detailed information can be found below (newer first):
 
 ---
 
+## 2026-11-30 01:30:04 RANDOM
+
++ random-check selected=5 of total=368
+
++ URLs:
+
+		deb https://mirror.freedif.org/termux/termux-x11 x11 main
+		deb https://mirrors.sustech.edu.cn/termux/apt/termux-games games stable
+		deb https://gnlug.org/pub/termux/termux-x11 x11 main
+		deb https://mirrors.aliyun.com/termux/termux-main stable main
+		deb https://mirror.polido.pt/termux/termux-root root stable
+
++ write : all=263 official=164 unofficial=96 science=7 games=7 unstable=7 glibc=3 x11=70 root=74 mode=random
+
++ commit
+
+
 ## 2026-11-30 01:00:06 RANDOM
 
 + random-check selected=5 of total=368
