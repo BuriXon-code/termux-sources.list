@@ -13,6 +13,23 @@ Detailed information can be found below (newer first):
 
 ---
 
+## 2026-12-01 06:30:04 RANDOM
+
++ random-check selected=5 of total=368
+
++ URLs:
+
+		deb https://termux.cloudflaremirrors.com/termux-packages-24 stable main
+		deb https://mirrors.nju.edu.cn/termux/apt/termux-x11 x11 main
+		deb https://packages.termux.dev/apt/termux-main-21 stable main
+		deb https://tur.kcubeterm.com tur-packages tur tur-on-device tur-continuous tur-multilib tur-hacking
+		deb https://mirror.diyarciftci.xyz/termux/termux-main stable main
+
++ write : all=259 official=160 unofficial=96 science=7 games=7 unstable=7 glibc=3 x11=71 root=70 mode=random
+
++ commit
+
+
 ## 2026-12-01 06:00:06 RANDOM
 
 + random-check selected=5 of total=368
