@@ -1,6 +1,6 @@
 # Unofficial mirrors
 
-Total: 96
+Total: 95
 
 - `deb https://www.gioyous.it/mirror.php/packages.termux.dev/apt/termux-root root stable`
 - `deb https://www.gioyous.it/mirror.php/packages.termux.dev/apt/termux-games games main`
@@ -54,7 +54,6 @@ Total: 96
 - `deb https://mirrors.sustech.edu.cn/termux/apt/termux-science science stable`
 - `deb https://mirrors.sustech.edu.cn/termux/apt/termux-games games stable`
 - `deb https://mirrors.sustech.edu.cn/termux/apt/termux-unstable unstable main`
-- `deb https://mirrors.sustech.edu.cn/termux/termux-packages-24 stable main`
 - `deb https://mirrors.sustech.edu.cn/termux/science-packages-24 science stable`
 - `deb https://mirrors.sustech.edu.cn/termux/game-packages-24 games stable`
 - `deb https://mirrors.sustech.edu.cn/termux/unstable-packages unstable main`

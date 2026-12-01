@@ -50,7 +50,6 @@ deb https://mirror.nju.edu.cn/termux/apt/termux-root root stable
 deb https://mirrors.sustech.edu.cn/termux/apt/termux-science science stable
 deb https://mirrors.sustech.edu.cn/termux/apt/termux-games games stable
 deb https://mirrors.sustech.edu.cn/termux/apt/termux-unstable unstable main
-deb https://mirrors.sustech.edu.cn/termux/termux-packages-24 stable main
 deb https://mirrors.sustech.edu.cn/termux/science-packages-24 science stable
 deb https://mirrors.sustech.edu.cn/termux/game-packages-24 games stable
 deb https://mirrors.sustech.edu.cn/termux/unstable-packages unstable main
