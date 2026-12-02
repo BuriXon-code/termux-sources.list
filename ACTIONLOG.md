@@ -13,6 +13,23 @@ Detailed information can be found below (newer first):
 
 ---
 
+## 2026-12-02 20:30:03 RANDOM
+
++ random-check selected=5 of total=368
+
++ URLs:
+
+		deb https://mirrors.aliyun.com/termux/termux-root root stable
+		deb https://mirror.mwt.me/termux/root root stable
+		deb https://mirrors.sustech.edu.cn/termux/science-packages-24 science stable
+		deb https://mirror.twds.com.tw/termux/termux-root root stable
+		deb https://packages-cf.termux.dev/apt/termux-main stable main
+
++ write : all=255 official=158 unofficial=94 science=7 games=7 unstable=7 glibc=3 x11=70 root=71 mode=random
+
++ commit
+
+
 ## 2026-12-02 20:05:00 PUSH
 
 + push
