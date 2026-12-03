@@ -1,6 +1,6 @@
 # Unofficial mirrors
 
-Total: 96
+Total: 95
 
 - `deb https://www.gioyous.it/mirror.php/packages.termux.dev/apt/termux-root root stable`
 - `deb https://www.gioyous.it/mirror.php/packages.termux.dev/apt/termux-games games main`
@@ -41,7 +41,6 @@ Total: 96
 - `deb https://cdn.lumito.net/termux/termux-x11 x11 main`
 - `deb https://ftp.agdsn.de/termux/termux-main-21 stable main`
 - `deb https://ftp.fau.de/termux/termux-main-21 stable main`
-- `deb https://is.mirror.flokinet.net/termux/termux-main-21 stable main`
 - `deb https://mirror.accum.se/mirror/termux.dev/termux-main-21 stable main`
 - `deb https://mirror.bouwhuis.network/termux/termux-main-21 stable main`
 - `deb https://mirror.bgp.rodeo/termux/termux-main-21 stable main`
