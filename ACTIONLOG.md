@@ -13,6 +13,23 @@ Detailed information can be found below (newer first):
 
 ---
 
+## 2026-12-04 17:00:03 RANDOM
+
++ random-check selected=5 of total=368
+
++ URLs:
+
+		deb http://mirror.yandex.ru/mirrors/termux-root root stable
+		deb https://mirror.aarnet.edu.au/pub/termux stable main
+		deb https://mirror.ordunet.ge/termux/termux-x11 x11 main
+		deb https://is.mirror.flokinet.net/termux/termux-main stable main
+		deb https://mirrors.cqu.edu.cn/termux/termux-root root stable
+
++ write : all=259 official=161 unofficial=95 science=7 games=7 unstable=7 glibc=3 x11=73 root=70 mode=random
+
++ commit
+
+
 ## 2026-12-04 16:30:07 RANDOM
 
 + random-check selected=5 of total=368
