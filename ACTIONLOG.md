@@ -13,6 +13,23 @@ Detailed information can be found below (newer first):
 
 ---
 
+## 2026-12-05 01:00:06 RANDOM
+
++ random-check selected=5 of total=368
+
++ URLs:
+
+		deb https://grimler.se/termux/termux-root root stable
+		deb https://mirror.sunred.org/termux/termux-main stable main
+		deb https://mirror.ufscar.br/termux/termux-root root stable
+		deb https://mirror.ordunet.ge/termux/termux-main-21 stable main
+		deb https://termux.librehat.com/apt/termux-unstable unstable main
+
++ write : all=256 official=159 unofficial=94 science=7 games=7 unstable=7 glibc=3 x11=72 root=70 mode=random
+
++ commit
+
+
 ## 2026-12-05 00:30:08 RANDOM
 
 + random-check selected=5 of total=368
