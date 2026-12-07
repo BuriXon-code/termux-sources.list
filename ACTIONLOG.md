@@ -13,6 +13,23 @@ Detailed information can be found below (newer first):
 
 ---
 
+## 2026-12-07 15:00:07 RANDOM
+
++ random-check selected=5 of total=368
+
++ URLs:
+
+		deb https://mirrors.saswata.xyz/termux/termux-main stable main
+		deb https://mirror.meowsmp.net/termux/termux-main stable main
+		deb https://easycli.sh/termux/termux-main-21 stable main
+		deb https://mirrors.utermux.dev/termux/termux-root root stable
+		deb https://mirror.jeonnam.school/termux/termux-root root stable
+
++ write : all=255 official=157 unofficial=95 science=7 games=7 unstable=7 glibc=3 x11=70 root=70 mode=random
+
++ commit
+
+
 ## 2026-12-07 14:30:03 RANDOM
 
 + random-check selected=5 of total=368
