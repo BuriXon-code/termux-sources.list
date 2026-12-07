@@ -13,6 +13,23 @@ Detailed information can be found below (newer first):
 
 ---
 
+## 2026-12-07 18:30:03 RANDOM
+
++ random-check selected=5 of total=368
+
++ URLs:
+
+		deb https://mirror.aarnet.edu.au/pub/termux-x11 x11 main
+		deb https://packages-cf.termux.dev/apt/termux-x11 x11 main
+		deb https://mirrors.rda.run/termux/termux-main stable main
+		deb https://mirrors.middlendian.com/termux/termux-main stable main
+		deb https://mirrors.saswata.cc/termux/termux-main stable main
+
++ write : all=255 official=156 unofficial=96 science=7 games=7 unstable=7 glibc=3 x11=70 root=70 mode=random
+
++ commit
+
+
 ## 2026-12-07 18:00:03 RANDOM
 
 + random-check selected=5 of total=368
