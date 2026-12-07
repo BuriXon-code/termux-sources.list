@@ -1,6 +1,6 @@
 # Unofficial mirrors
 
-Total: 95
+Total: 94
 
 - `deb https://www.gioyous.it/mirror.php/packages.termux.dev/apt/termux-root root stable`
 - `deb https://www.gioyous.it/mirror.php/packages.termux.dev/apt/termux-games games main`
@@ -30,7 +30,6 @@ Total: 95
 - `deb https://mirror.rabisu.com/mirrors/termux/termux-packages-24 stable main`
 - `deb https://mirror.rabisu.com/mirrors/termux/termux-root-packages-24 root stable`
 - `deb https://mirror.rabisu.com/mirrors/termux/unstable-packages unstable main`
-- `deb https://mirror.rabisu.com/mirrors/termux/x11-packages x11 main`
 - `deb https://mirror.whiterosetech.org/termux-main stable main`
 - `deb https://mirror.whiterosetech.org/termux-root root stable`
 - `deb https://mirror.whiterosetech.org/termux-x11 x11 main`

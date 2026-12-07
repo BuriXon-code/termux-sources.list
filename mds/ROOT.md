@@ -1,6 +1,6 @@
 # Termux:Root mirrors
 
-Total: 71
+Total: 70
 
 - `deb https://packages.termux.dev/apt/termux-root root stable`
 - `deb https://packages-cf.termux.dev/apt/termux-root root stable`
@@ -26,7 +26,6 @@ Total: 71
 - `deb https://mirror.bouwhuis.network/termux/termux-root root stable`
 - `deb https://mirror.sunred.org/termux/termux-root root stable`
 - `deb https://ro.mirror.flokinet.net/termux/termux-root root stable`
-- `deb https://termux.3san.dev/termux/termux-root root stable`
 - `deb https://termux.librehat.com/apt/termux-root root stable`
 - `deb https://gnlug.org/pub/termux/termux-root root stable`
 - `deb https://mirror.fcix.net/termux/termux-root root stable`
