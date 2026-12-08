@@ -13,6 +13,23 @@ Detailed information can be found below (newer first):
 
 ---
 
+## 2026-12-08 09:00:04 RANDOM
+
++ random-check selected=5 of total=368
+
++ URLs:
+
+		deb https://mirror.sng.sg/termux-root root stable
+		deb https://javinator9889.com/termux-main stable main
+		deb https://mirror.nag.albony.in/termux/termux-root root stable
+		deb http://mirror.yandex.ru/mirrors/termux-x11 x11 main
+		deb https://packages.termux.dev/apt/termux-root root stable
+
++ write : all=251 official=156 unofficial=92 science=6 games=6 unstable=7 glibc=3 x11=70 root=70 mode=random
+
++ commit
+
+
 ## 2026-12-08 08:30:03 RANDOM
 
 + random-check selected=5 of total=368
