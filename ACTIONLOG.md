@@ -13,6 +13,23 @@ Detailed information can be found below (newer first):
 
 ---
 
+## 2026-12-08 20:30:08 RANDOM
+
++ random-check selected=5 of total=368
+
++ URLs:
+
+		deb https://termux.cdn.lumito.net/termux-root root stable
+		deb https://cdn.lumito.net/termux/termux-root root stable
+		deb https://mirrors.krnk.org/apt/termux/termux-main stable main
+		deb https://mirror.albony.xyz/termux/termux-main stable main
+		deb https://nl.mirror.flokinet.net/termux/termux-x11 x11 main
+
++ write : all=252 official=156 unofficial=93 science=6 games=6 unstable=6 glibc=3 x11=70 root=70 mode=random
+
++ commit
+
+
 ## 2026-12-08 20:05:00 PUSH
 
 + push
