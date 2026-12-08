@@ -13,6 +13,23 @@ Detailed information can be found below (newer first):
 
 ---
 
+## 2026-12-08 07:30:08 RANDOM
+
++ random-check selected=5 of total=368
+
++ URLs:
+
+		deb https://packages-cf.termux.dev/apt/termux-main stable main
+		deb https://mirror.whiterosetech.org/termux-x11 x11 main
+		deb https://mirrors.saswata.cc/termux/termux-root root stable
+		deb https://mirror.iscas.ac.cn/termux/apt/termux-x11 x11 main
+		deb https://termux.danyael.xyz/termux/termux-root root stable
+
++ write : all=252 official=156 unofficial=93 science=6 games=7 unstable=7 glibc=3 x11=70 root=70 mode=random
+
++ commit
+
+
 ## 2026-12-08 07:00:07 RANDOM
 
 + random-check selected=5 of total=368
