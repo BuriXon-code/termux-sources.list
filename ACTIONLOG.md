@@ -13,6 +13,23 @@ Detailed information can be found below (newer first):
 
 ---
 
+## 2026-12-08 16:30:07 RANDOM
+
++ random-check selected=5 of total=368
+
++ URLs:
+
+		deb https://mirror.rinarin.dev/termux/termux-main-21 stable main
+		deb https://mirror.ordunet.ge/termux/termux-main-21 stable main
+		deb https://mirror.fcix.net/termux/termux-root root stable
+		deb https://mirror.freedif.org/termux/termux-x11 x11 main
+		deb https://mirrors.rda.run/termux/termux-root root stable
+
++ write : all=251 official=156 unofficial=92 science=6 games=6 unstable=6 glibc=3 x11=70 root=70 mode=random
+
++ commit
+
+
 ## 2026-12-08 16:05:00 PUSH
 
 + push
