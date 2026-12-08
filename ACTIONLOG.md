@@ -13,6 +13,23 @@ Detailed information can be found below (newer first):
 
 ---
 
+## 2026-12-08 02:00:04 RANDOM
+
++ random-check selected=5 of total=368
+
++ URLs:
+
+		deb https://termux.nibbles.dogpoo.club/termux-x11 x11 main
+		deb https://mirror.ufscar.br/termux/termux-root root stable
+		deb https://mirrors.utermux.dev/termux/termux-x11 x11 main
+		deb https://md.mirrors.hacktegic.com/termux/termux-x11 x11 main
+		deb https://mirror.polido.pt/termux/termux-main stable main
+
++ write : all=253 official=156 unofficial=94 science=7 games=7 unstable=7 glibc=3 x11=70 root=70 mode=random
+
++ commit
+
+
 ## 2026-12-08 01:30:04 RANDOM
 
 + random-check selected=5 of total=368
