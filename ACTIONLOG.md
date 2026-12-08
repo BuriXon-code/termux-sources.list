@@ -13,6 +13,23 @@ Detailed information can be found below (newer first):
 
 ---
 
+## 2026-12-08 17:30:08 RANDOM
+
++ random-check selected=5 of total=368
+
++ URLs:
+
+		deb https://plug-mirror.rcac.purdue.edu/termux/termux-root root stable
+		deb https://mirrors.sustech.edu.cn/termux/apt/termux-x11 x11 main
+		deb https://mirror.ufscar.br/termux/termux-root root stable
+		deb https://mirrors.in.sahilister.net/termux/termux-x11 x11 main
+		deb https://mirrors.de.sahilister.net/termux/termux-root root stable
+
++ write : all=251 official=156 unofficial=92 science=6 games=6 unstable=6 glibc=3 x11=70 root=70 mode=random
+
++ commit
+
+
 ## 2026-12-08 17:00:03 RANDOM
 
 + random-check selected=5 of total=368
