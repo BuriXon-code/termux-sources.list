@@ -13,6 +13,23 @@ Detailed information can be found below (newer first):
 
 ---
 
+## 2026-12-09 20:30:04 RANDOM
+
++ random-check selected=5 of total=368
+
++ URLs:
+
+		deb https://mirror.iscas.ac.cn/termux/apt/termux-root root stable
+		deb https://mirror.sng.sg/termux-root root stable
+		deb https://packages.termux.dev/apt/termux-root root stable
+		deb https://mirror.bardia.tech/termux/termux-x11 x11 main
+		deb https://mirrors.pku.edu.cn/termux/termux-root root stable
+
++ write : all=256 official=158 unofficial=95 science=7 games=6 unstable=7 glibc=3 x11=72 root=70 mode=random
+
++ commit
+
+
 ## 2026-12-09 20:05:02 PUSH
 
 + push
