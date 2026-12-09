@@ -13,6 +13,23 @@ Detailed information can be found below (newer first):
 
 ---
 
+## 2026-12-09 03:30:07 RANDOM
+
++ random-check selected=5 of total=368
+
++ URLs:
+
+		deb https://mirror.sng.sg/termux-x11 x11 main
+		deb https://is.mirror.flokinet.net/termux/termux-main stable main
+		deb https://mirrors.medzik.dev/termux/termux-x11 x11 main
+		deb https://mirror.whiterosetech.org/termux-root root stable
+		deb https://www.gioyous.it/mirror.php/packages.termux.dev/apt/termux-games games main
+
++ write : all=252 official=156 unofficial=93 science=6 games=6 unstable=6 glibc=3 x11=70 root=71 mode=random
+
++ commit
+
+
 ## 2026-12-09 03:00:03 RANDOM
 
 + random-check selected=5 of total=368
