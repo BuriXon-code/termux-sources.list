@@ -13,6 +13,23 @@ Detailed information can be found below (newer first):
 
 ---
 
+## 2026-12-09 09:00:03 RANDOM
+
++ random-check selected=5 of total=368
+
++ URLs:
+
+		deb https://gnlug.org/pub/termux/termux-root root stable
+		deb https://cdn.lumito.net/termux/termux-main stable main
+		deb https://mirror.nevacloud.com/applications/termux/termux-x11 x11 main
+		deb https://mirrors.ravidwivedi.in/termux/termux-main stable main
+		deb https://packages.termux.dev/apt/termux-glibc glibc main
+
++ write : all=254 official=157 unofficial=94 science=7 games=6 unstable=6 glibc=3 x11=71 root=71 mode=random
+
++ commit
+
+
 ## 2026-12-09 08:30:03 RANDOM
 
 + random-check selected=5 of total=368

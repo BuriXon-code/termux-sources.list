@@ -1,6 +1,6 @@
 # Official mirrors
 
-Total: 156
+Total: 157
 
 - `deb https://packages.termux.dev/apt/termux-main stable main`
 - `deb https://packages.termux.dev/apt/termux-root root stable`
@@ -158,3 +158,4 @@ Total: 156
 - `deb https://mirrors.krnk.org/apt/termux/termux-main stable main`
 - `deb https://termux.3san.dev/termux/termux-root root stable`
 - `deb https://termux.3san.dev/termux/termux-x11 x11 main`
+- `deb https://mirror.nevacloud.com/applications/termux/termux-x11 x11 main`
