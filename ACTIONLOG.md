@@ -13,6 +13,23 @@ Detailed information can be found below (newer first):
 
 ---
 
+## 2026-12-09 10:00:04 RANDOM
+
++ random-check selected=5 of total=368
+
++ URLs:
+
+		deb https://termux.nibbles.dogpoo.club/termux-root root stable
+		deb https://tur.kcubeterm.com tur-packages tur tur-on-device tur-continuous tur-multilib tur-hacking
+		deb https://mirror.bardia.tech/termux/termux-main stable main
+		deb https://ftp.icm.edu.pl/pub/Linux/dist/termux/termux-x11 x11 main
+		deb https://ftp.agdsn.de/termux/termux-main-21 stable main
+
++ write : all=255 official=158 unofficial=94 science=7 games=6 unstable=6 glibc=3 x11=72 root=71 mode=random
+
++ commit
+
+
 ## 2026-12-09 09:30:05 RANDOM
 
 + random-check selected=5 of total=368
