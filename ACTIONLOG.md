@@ -13,6 +13,23 @@ Detailed information can be found below (newer first):
 
 ---
 
+## 2026-12-09 05:30:05 RANDOM
+
++ random-check selected=5 of total=368
+
++ URLs:
+
+		deb https://www.gioyous.it/mirror.php/packages.termux.dev/apt/termux-main stable main
+		deb https://packages.nscdn.top/termux-x11 x11 main
+		deb https://mirror.autkin.net/termux/termux-root root stable
+		deb https://packages-cf.termux.dev/apt/termux-glibc glibc stable
+		deb https://mirror.rabisu.com/mirrors/termux/apt/termux-science science main
+
++ write : all=253 official=156 unofficial=94 science=7 games=6 unstable=6 glibc=3 x11=70 root=71 mode=random
+
++ commit
+
+
 ## 2026-12-09 05:00:06 RANDOM
 
 + random-check selected=5 of total=368
