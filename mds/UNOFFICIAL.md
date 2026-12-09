@@ -1,6 +1,6 @@
 # Unofficial mirrors
 
-Total: 94
+Total: 95
 
 - `deb https://www.gioyous.it/mirror.php/packages.termux.dev/apt/termux-root root stable`
 - `deb https://www.gioyous.it/mirror.php/packages.termux.dev/apt/termux-games games main`
@@ -96,3 +96,4 @@ Total: 94
 - `deb https://mirror.kairun.jp/termux/termux-main stable main`
 - `deb https://mirror.rabisu.com/mirrors/termux/termux-packages-24 stable main`
 - `deb https://mirror.rabisu.com/mirrors/termux/apt/termux-science science main`
+- `deb https://mirror.rabisu.com/mirrors/termux/apt/termux-unstable unstable main`
