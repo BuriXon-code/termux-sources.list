@@ -13,6 +13,23 @@ Detailed information can be found below (newer first):
 
 ---
 
+## 2026-12-10 23:30:02 RANDOM
+
++ random-check selected=5 of total=368
+
++ URLs:
+
+		deb https://mirrors.middlendian.com/termux/termux-x11 x11 main
+		deb https://mirror.whiterosetech.org/termux-root root stable
+		deb https://mirror.albony.xyz/termux/termux-main stable main
+		deb https://termux.cloudflaremirrors.com/termux-packages-24 stable main
+		deb https://mirror.freedif.org/termux/termux-root root stable
+
++ write : all=258 official=158 unofficial=97 science=7 games=6 unstable=7 glibc=3 x11=72 root=70 mode=random
+
++ commit
+
+
 ## 2026-12-10 23:00:04 RANDOM
 
 + random-check selected=5 of total=368
