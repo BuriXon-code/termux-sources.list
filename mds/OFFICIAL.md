@@ -159,4 +159,4 @@ Total: 158
 - `deb https://termux.3san.dev/termux/termux-x11 x11 main`
 - `deb https://mirror.nevacloud.com/applications/termux/termux-x11 x11 main`
 - `deb https://ftp.icm.edu.pl/pub/Linux/dist/termux/termux-x11 x11 main`
-- `deb https://mirror.nevacloud.com/applications/termux/termux-main stable main`
+- `deb https://termux.3san.dev/termux/termux-main stable main`
