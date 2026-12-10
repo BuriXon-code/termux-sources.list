@@ -13,6 +13,23 @@ Detailed information can be found below (newer first):
 
 ---
 
+## 2026-12-10 21:00:04 RANDOM
+
++ random-check selected=5 of total=368
+
++ URLs:
+
+		deb https://mirrors.sustech.edu.cn/termux/science-packages-24 science stable
+		deb http://mirrors.qlu.edu.cn/termux/termux-x11 x11 main
+		deb https://mirror.accum.se/mirror/termux.dev/termux-main-21 stable main
+		deb https://mirrors.utermux.dev/termux/termux-main stable main
+		deb https://md.mirrors.hacktegic.com/termux/termux-main stable main
+
++ write : all=258 official=158 unofficial=97 science=7 games=6 unstable=7 glibc=3 x11=72 root=70 mode=random
+
++ commit
+
+
 ## 2026-12-10 20:30:04 RANDOM
 
 + random-check selected=5 of total=368
