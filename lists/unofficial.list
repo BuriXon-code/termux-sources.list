@@ -93,3 +93,4 @@ deb https://mirror.kairun.jp/termux/termux-main stable main
 deb https://mirror.rabisu.com/mirrors/termux/termux-packages-24 stable main
 deb https://mirror.rabisu.com/mirrors/termux/apt/termux-science science main
 deb https://mirror.rabisu.com/mirrors/termux/apt/termux-unstable unstable main
+deb https://mirror.fouadd.dev/termux stable main
