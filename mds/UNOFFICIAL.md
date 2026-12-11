@@ -1,6 +1,6 @@
 # Unofficial mirrors
 
-Total: 97
+Total: 98
 
 - `deb https://www.gioyous.it/mirror.php/packages.termux.dev/apt/termux-root root stable`
 - `deb https://www.gioyous.it/mirror.php/packages.termux.dev/apt/termux-games games main`
@@ -99,3 +99,4 @@ Total: 97
 - `deb https://mirror.rabisu.com/mirrors/termux/apt/termux-unstable unstable main`
 - `deb https://mirror.fouadd.dev/termux stable main`
 - `deb https://is.mirror.flokinet.net/termux/termux-main-21 stable main`
+- `deb https://mirror.rabisu.com/mirrors/termux/game-packages-24 games main`
