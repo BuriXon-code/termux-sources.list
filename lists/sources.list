@@ -257,3 +257,4 @@ deb https://is.mirror.flokinet.net/termux/termux-main-21 stable main
 deb https://termux.3san.dev/termux/termux-main stable main
 deb https://mirror.rabisu.com/mirrors/termux/game-packages-24 games main
 deb https://is.mirror.flokinet.net/termux/termux-root root stable
+deb https://mirrors.krnk.org/apt/termux/termux-x11 x11 main
