@@ -69,3 +69,4 @@ deb https://mirrors.sustech.edu.cn/termux/termux-root-packages-24 root stable
 deb https://nl.mirror.flokinet.net/termux/termux-root root stable
 deb https://termux.3san.dev/termux/termux-root root stable
 deb https://is.mirror.flokinet.net/termux/termux-root root stable
+deb https://mirror.hiesoft.net/termux/termux-root root stable
