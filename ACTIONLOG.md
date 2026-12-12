@@ -13,6 +13,23 @@ Detailed information can be found below (newer first):
 
 ---
 
+## 2026-12-12 18:30:03 RANDOM
+
++ random-check selected=5 of total=368
+
++ URLs:
+
+		deb https://mirrors.cbrx.io/apt/termux/termux-main stable main
+		deb https://mirror.nevacloud.com/applications/termux/termux-root root stable
+		deb https://mirrors.krnk.org/apt/termux/termux-x11 x11 main
+		deb https://mirror.autkin.net/termux/termux-root root stable
+		deb https://termux.librehat.com/apt/termux-science science stable
+
++ write : all=263 official=162 unofficial=98 science=7 games=7 unstable=7 glibc=3 x11=73 root=72 mode=random
+
++ commit
+
+
 ## 2026-12-12 18:00:03 RANDOM
 
 + random-check selected=5 of total=368
