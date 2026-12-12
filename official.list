@@ -107,7 +107,6 @@ deb https://tmx.xvx.my.id/apt/termux-main stable main
 deb https://mirrors.krnk.org/apt/termux/termux-root root stable
 deb https://repository.su/termux/termux-root root stable
 deb https://mirrors.aliyun.com/termux/termux-root root stable
-deb https://mirrors.aliyun.com/termux/termux-main stable main
 deb https://mirror.rinarin.dev/termux/termux-root root stable
 deb https://mirrors.cernet.edu.cn/termux/apt/termux-main stable main
 deb https://mirrors.aliyun.com/termux/termux-x11 x11 main
