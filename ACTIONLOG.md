@@ -13,6 +13,23 @@ Detailed information can be found below (newer first):
 
 ---
 
+## 2026-12-12 14:30:08 RANDOM
+
++ random-check selected=5 of total=368
+
++ URLs:
+
+		deb https://apps.fgs.cl/termux/termux-main stable main
+		deb http://mirror.mephi.ru/termux/termux-root root stable
+		deb https://mirror.accum.se/mirror/termux.dev/termux-root root stable
+		deb https://mirror.sjtu.edu.cn/termux/termux-main stable main
+		deb https://mirrors.sustech.edu.cn/termux/apt/termux-games games stable
+
++ write : all=263 official=162 unofficial=98 science=7 games=7 unstable=7 glibc=3 x11=73 root=72 mode=random
+
++ commit
+
+
 ## 2026-12-12 14:00:04 RANDOM
 
 + random-check selected=5 of total=368
