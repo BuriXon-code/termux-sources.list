@@ -1,6 +1,6 @@
 # Termux:Root mirrors
 
-Total: 72
+Total: 71
 
 - `deb https://packages.termux.dev/apt/termux-root root stable`
 - `deb https://packages-cf.termux.dev/apt/termux-root root stable`
@@ -52,7 +52,6 @@ Total: 72
 - `deb http://mirror.mephi.ru/termux/termux-root root stable`
 - `deb https://mirror.nyist.edu.cn/termux/apt/termux-root root stable`
 - `deb https://mirror.freedif.org/termux/termux-root root stable`
-- `deb http://mirrors.qlu.edu.cn/termux/termux-root root stable`
 - `deb https://mirrors.cbrx.io/apt/termux/termux-root root stable`
 - `deb https://mirrors.krnk.org/apt/termux/termux-root root stable`
 - `deb https://repository.su/termux/termux-root root stable`

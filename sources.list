@@ -177,7 +177,6 @@ deb https://grimler.se/termux/termux-main stable main
 deb https://mirrors.cernet.edu.cn/termux/apt/termux-x11 x11 main
 deb http://mirrors.qlu.edu.cn/termux/termux-main stable main
 deb https://mirror.kairun.jp/termux/termux-x11 x11 main
-deb http://mirrors.qlu.edu.cn/termux/termux-root root stable
 deb https://mirrors.cbrx.io/apt/termux/termux-root root stable
 deb http://mirrors.qlu.edu.cn/termux/termux-x11 x11 main
 deb https://tur.kcubeterm.com tur-packages tur tur-on-device tur-continuous tur-multilib tur-hacking
