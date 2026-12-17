@@ -13,6 +13,23 @@ Detailed information can be found below (newer first):
 
 ---
 
+## 2026-12-17 19:00:02 RANDOM
+
++ random-check selected=5 of total=368
+
++ URLs:
+
+		deb https://mirror.sng.sg/termux stable main
+		deb https://mirrors.cqupt.edu.cn/termux/termux-x11 x11 main
+		deb https://mirror.hiesoft.net/termux/termux-main-21 stable main
+		deb https://mirror.ordunet.ge/termux/termux-main-21 stable main
+		deb https://mirror.sd6server.xyz/termux-main stable main
+
++ write : all=260 official=159 unofficial=98 science=7 games=7 unstable=7 glibc=3 x11=71 root=72 mode=random
+
++ commit
+
+
 ## 2026-12-17 18:30:05 RANDOM
 
 + random-check selected=5 of total=368
