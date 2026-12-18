@@ -13,6 +13,23 @@ Detailed information can be found below (newer first):
 
 ---
 
+## 2026-12-18 17:30:08 RANDOM
+
++ random-check selected=5 of total=368
+
++ URLs:
+
+		deb https://mirror.jeonnam.school/termux/termux-main-21 stable main
+		deb https://mirror.mwt.me/termux/x11 x11 main
+		deb https://mirror.nevacloud.com/applications/termux/termux-root root stable
+		deb https://easycli.sh/termux/termux-x11 x11 main
+		deb https://cdn.lumito.net/termux/termux-x11 x11 main
+
++ write : all=259 official=159 unofficial=97 science=7 games=7 unstable=7 glibc=3 x11=71 root=72 mode=random
+
++ commit
+
+
 ## 2026-12-18 17:00:07 RANDOM
 
 + random-check selected=5 of total=368
