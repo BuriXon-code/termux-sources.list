@@ -13,6 +13,23 @@ Detailed information can be found below (newer first):
 
 ---
 
+## 2026-12-20 22:30:04 RANDOM
+
++ random-check selected=5 of total=368
+
++ URLs:
+
+		deb https://mirror.rabisu.com/mirrors/termux/apt/termux-science science main
+		deb https://ftp.fau.de/termux/termux-root root stable
+		deb https://repository.su/termux/termux-root root stable
+		deb https://mirrors.sustech.edu.cn/termux/apt/termux-root root stable
+		deb https://mirror.cutie.dating/termux/termux-main stable main
+
++ write : all=260 official=159 unofficial=98 science=7 games=7 unstable=7 glibc=3 x11=71 root=71 mode=random
+
++ commit
+
+
 ## 2026-12-20 22:00:02 RANDOM
 
 + random-check selected=5 of total=368
