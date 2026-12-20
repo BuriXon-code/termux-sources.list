@@ -13,6 +13,23 @@ Detailed information can be found below (newer first):
 
 ---
 
+## 2026-12-20 11:00:03 RANDOM
+
++ random-check selected=5 of total=368
+
++ URLs:
+
+		deb https://is.mirror.flokinet.net/termux/termux-root root stable
+		deb https://mirrors.wale.id.au/termux/termux-root root stable
+		deb https://packages.nscdn.top/termux-main stable main
+		deb https://tur.kcubeterm.com tur-packages tur tur-on-device tur-continuous tur-multilib tur-hacking
+		deb https://termux.nibbles.dogpoo.club/termux-x11 x11 main
+
++ write : all=261 official=160 unofficial=98 science=7 games=7 unstable=7 glibc=3 x11=71 root=72 mode=random
+
++ commit
+
+
 ## 2026-12-20 10:30:03 RANDOM
 
 + random-check selected=5 of total=368
