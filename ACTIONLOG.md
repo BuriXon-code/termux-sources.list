@@ -13,6 +13,23 @@ Detailed information can be found below (newer first):
 
 ---
 
+## 2026-12-21 15:30:04 RANDOM
+
++ random-check selected=5 of total=368
+
++ URLs:
+
+		deb https://mirrors.sustech.edu.cn/termux/apt/termux-games games stable
+		deb https://grimler.se/termux/termux-root root stable
+		deb https://mirrors.sustech.edu.cn/termux/apt/termux-main stable main
+		deb https://mirror.jeonnam.school/termux/termux-main stable main
+		deb https://cdimage.debian.org/mirror/termux.dev/apt/termux-root root stable
+
++ write : all=260 official=159 unofficial=98 science=7 games=7 unstable=7 glibc=3 x11=71 root=71 mode=random
+
++ commit
+
+
 ## 2026-12-21 15:00:03 RANDOM
 
 + random-check selected=5 of total=368
