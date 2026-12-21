@@ -65,7 +65,6 @@ deb https://termux.3san.dev/termux/termux-root root stable
 deb https://is.mirror.flokinet.net/termux/termux-root root stable
 deb https://mirror.hiesoft.net/termux/termux-root root stable
 deb https://mirrors.cernet.edu.cn/termux/apt/termux-root root stable
-deb https://ftp.icm.edu.pl/pub/Linux/dist/termux/termux-root root stable
 deb http://mirrors.qlu.edu.cn/termux/termux-root root stable
 deb https://mirror.csclub.uwaterloo.ca/termux/termux-root root stable
 deb https://mirror.sunred.org/termux/termux-root root stable
