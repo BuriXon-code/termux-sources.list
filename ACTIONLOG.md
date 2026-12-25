@@ -13,6 +13,23 @@ Detailed information can be found below (newer first):
 
 ---
 
+## 2026-12-25 22:00:03 RANDOM
+
++ random-check selected=5 of total=368
+
++ URLs:
+
+		deb https://mirror.csclub.uwaterloo.ca/termux/termux-x11 x11 main
+		deb https://termux.nibbles.dogpoo.club/termux-root root stable
+		deb https://mirror.meowsmp.net/termux/termux-root root stable
+		deb https://mirror.rinarin.dev/termux/termux-root root stable
+		deb https://mirrors.sustech.edu.cn/termux/apt/termux-unstable unstable main
+
++ write : all=256 official=156 unofficial=97 science=7 games=7 unstable=7 glibc=3 x11=70 root=69 mode=random
+
++ commit
+
+
 ## 2026-12-25 21:30:03 RANDOM
 
 + random-check selected=5 of total=368
