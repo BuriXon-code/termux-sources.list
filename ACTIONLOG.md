@@ -13,6 +13,23 @@ Detailed information can be found below (newer first):
 
 ---
 
+## 2026-12-25 22:30:03 RANDOM
+
++ random-check selected=5 of total=368
+
++ URLs:
+
+		deb https://termux.librehat.com/apt/termux-root root stable
+		deb https://termux.sourceforge.io/termux-packages-24 stable main
+		deb https://mirror.rabisu.com/mirrors/termux/game-packages-24 games main
+		deb https://mirrors.zju.edu.cn/termux/apt/termux-main stable main
+		deb https://mirror.ordunet.ge/termux/termux-x11 x11 main
+
++ write : all=256 official=156 unofficial=97 science=7 games=7 unstable=7 glibc=3 x11=70 root=69 mode=random
+
++ commit
+
+
 ## 2026-12-25 22:00:03 RANDOM
 
 + random-check selected=5 of total=368
