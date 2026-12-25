@@ -13,6 +13,23 @@ Detailed information can be found below (newer first):
 
 ---
 
+## 2026-12-25 11:30:06 RANDOM
+
++ random-check selected=5 of total=368
+
++ URLs:
+
+		deb https://linux.domainesia.com/applications/termux/termux-root root stable
+		deb https://termux.cloudflaremirrors.com/termux-root-24 root stable
+		deb https://mirror.bouwhuis.network/termux/termux-x11 x11 main
+		deb https://mirror.mwt.me/termux/x11 x11 main
+		deb https://packages.termux.dev/apt/termux-games games main
+
++ write : all=258 official=158 unofficial=97 science=7 games=7 unstable=7 glibc=3 x11=71 root=68 mode=random
+
++ commit
+
+
 ## 2026-12-25 11:00:06 RANDOM
 
 + random-check selected=5 of total=368
