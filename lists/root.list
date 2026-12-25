@@ -56,7 +56,6 @@ deb https://mirrors.zju.edu.cn/termux/apt/termux-root root stable
 deb https://mirror.sjtu.edu.cn/termux/termux-root root stable
 deb https://linux.domainesia.com/applications/termux/termux-root root stable
 deb https://mirror.leitecastro.com/termux/termux-root root stable
-deb https://mirrors.cqupt.edu.cn/termux/termux-root root stable
 deb https://mirrors.nju.edu.cn/termux/apt/termux-root root stable
 deb https://mirrors.sustech.edu.cn/termux/apt/termux-root root stable
 deb https://mirrors.sustech.edu.cn/termux/termux-root-packages-24 root stable
