@@ -13,6 +13,23 @@ Detailed information can be found below (newer first):
 
 ---
 
+## 2026-12-26 00:30:04 RANDOM
+
++ random-check selected=5 of total=368
+
++ URLs:
+
+		deb https://mirrors.saswata.xyz/termux/termux-root root stable
+		deb https://mirror.sd6server.xyz/termux-main stable main
+		deb https://tur.kcubeterm.com tur-packages tur tur-on-device tur-continuous tur-multilib tur-hacking
+		deb https://mirror.nju.edu.cn/termux/apt/termux-main stable main
+		deb https://mirror.accum.se/mirror/termux.dev/termux-root root stable
+
++ write : all=256 official=156 unofficial=97 science=7 games=7 unstable=7 glibc=3 x11=70 root=69 mode=random
+
++ commit
+
+
 ## 2026-12-26 00:05:02 PUSH
 
 + push
