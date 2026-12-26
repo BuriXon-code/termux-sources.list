@@ -67,3 +67,4 @@ deb http://mirrors.qlu.edu.cn/termux/termux-root root stable
 deb https://mirror.csclub.uwaterloo.ca/termux/termux-root root stable
 deb https://mirror.sunred.org/termux/termux-root root stable
 deb https://repository.su/termux/termux-root root stable
+deb https://mirrors.cernet.edu.cn/termux/apt/termux-root root stable
