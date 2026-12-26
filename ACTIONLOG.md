@@ -13,6 +13,23 @@ Detailed information can be found below (newer first):
 
 ---
 
+## 2026-12-26 19:00:58 RANDOM
+
++ random-check selected=5 of total=368
+
++ URLs:
+
+		deb https://mirror.mwt.me/termux/x11 x11 main
+		deb https://mirror.sng.sg/termux-root root stable
+		deb https://mirror.mwt.me/termux/root root stable
+		deb https://mirrors.sustech.edu.cn/termux/science-packages-24 science stable
+		deb https://mirror.rabisu.com/mirrors/termux/game-packages-24 games main
+
++ write : all=256 official=158 unofficial=95 science=7 games=7 unstable=7 glibc=3 x11=70 root=70 mode=random
+
++ commit
+
+
 ## 2026-12-26 18:30:02 RANDOM
 
 + random-check selected=5 of total=368
