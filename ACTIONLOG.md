@@ -13,6 +13,23 @@ Detailed information can be found below (newer first):
 
 ---
 
+## 2026-12-26 15:30:03 RANDOM
+
++ random-check selected=5 of total=368
+
++ URLs:
+
+		deb https://www.gioyous.it/mirror.php/packages.termux.dev/apt/termux-x11 x11 main
+		deb https://is.mirror.flokinet.net/termux/termux-main stable main
+		deb https://mirrors.saswata.cc/termux/termux-x11 x11 main
+		deb https://mirrors.aliyun.com/termux/termux-main stable main
+		deb https://mirror.nju.edu.cn/termux/apt/termux-x11 x11 main
+
++ write : all=254 official=156 unofficial=95 science=7 games=7 unstable=7 glibc=3 x11=70 root=69 mode=random
+
++ commit
+
+
 ## 2026-12-26 15:00:03 RANDOM
 
 + random-check selected=5 of total=368
