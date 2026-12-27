@@ -1,6 +1,6 @@
 # Official mirrors
 
-Total: 155
+Total: 154
 
 - `deb https://packages.termux.dev/apt/termux-main stable main`
 - `deb https://packages.termux.dev/apt/termux-root root stable`
@@ -153,7 +153,6 @@ Total: 155
 - `deb https://mirrors.aliyun.com/termux/termux-main stable main`
 - `deb https://repository.su/termux/termux-main stable main`
 - `deb https://mirrors.cernet.edu.cn/termux/apt/termux-x11 x11 main`
-- `deb https://repository.su/termux/termux-root root stable`
 - `deb https://mirrors.cernet.edu.cn/termux/apt/termux-root root stable`
 - `deb https://ftp.icm.edu.pl/pub/Linux/dist/termux/termux-root root stable`
 - `deb https://mirrors.sau.edu.cn/termux/apt/termux-root root stable`
