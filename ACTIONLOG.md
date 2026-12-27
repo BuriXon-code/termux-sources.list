@@ -13,6 +13,23 @@ Detailed information can be found below (newer first):
 
 ---
 
+## 2026-12-27 08:00:08 RANDOM
+
++ random-check selected=5 of total=368
+
++ URLs:
+
+		deb https://mirrors.sustech.edu.cn/termux/apt/termux-x11 x11 main
+		deb https://easycli.sh/termux/termux-x11 x11 main
+		deb https://mirror.jeonnam.school/termux/termux-x11 x11 main
+		deb https://mirror.hiesoft.net/termux/termux-main-21 stable main
+		deb https://mirror.ufscar.br/termux/termux-main stable main
+
++ write : all=249 official=153 unofficial=93 science=7 games=7 unstable=7 glibc=3 x11=69 root=70 mode=random
+
++ commit
+
+
 ## 2026-12-27 07:30:21 RANDOM
 
 + random-check selected=5 of total=368
