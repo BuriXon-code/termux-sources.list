@@ -13,6 +13,23 @@ Detailed information can be found below (newer first):
 
 ---
 
+## 2026-12-27 09:00:08 RANDOM
+
++ random-check selected=5 of total=368
+
++ URLs:
+
+		deb https://ftp.icm.edu.pl/pub/Linux/dist/termux/termux-main stable main
+		deb https://mirror.ordunet.ge/termux/termux-main-21 stable main
+		deb https://grimler.se/termux/termux-main stable main
+		deb https://mirrors.pku.edu.cn/termux/termux-main stable main
+		deb https://ro.mirror.flokinet.net/termux/termux-main stable main
+
++ write : all=248 official=153 unofficial=92 science=7 games=7 unstable=7 glibc=3 x11=69 root=69 mode=random
+
++ commit
+
+
 ## 2026-12-27 08:30:08 RANDOM
 
 + random-check selected=5 of total=368
