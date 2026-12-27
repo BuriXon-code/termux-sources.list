@@ -67,3 +67,4 @@ deb https://mirror.sunred.org/termux/termux-root root stable
 deb https://repository.su/termux/termux-root root stable
 deb https://mirrors.cernet.edu.cn/termux/apt/termux-root root stable
 deb https://ftp.icm.edu.pl/pub/Linux/dist/termux/termux-root root stable
+deb https://mirrors.sau.edu.cn/termux/apt/termux-root root stable
