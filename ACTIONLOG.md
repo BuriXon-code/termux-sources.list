@@ -13,6 +13,23 @@ Detailed information can be found below (newer first):
 
 ---
 
+## 2026-12-30 12:00:04 RANDOM
+
++ random-check selected=5 of total=368
+
++ URLs:
+
+		deb https://mirror.bardia.tech/termux/termux-x11 x11 main
+		deb https://termux.mentality.rip/termux-x11 x11 main
+		deb https://mirror.sjtu.edu.cn/termux/termux-main stable main
+		deb https://mirrors.zju.edu.cn/termux/apt/termux-main stable main
+		deb https://cdimage.debian.org/mirror/termux.dev/apt/termux-x11 x11 main
+
++ write : all=255 official=158 unofficial=94 science=7 games=7 unstable=7 glibc=3 x11=69 root=71 mode=random
+
++ commit
+
+
 ## 2026-12-30 11:30:05 RANDOM
 
 + random-check selected=5 of total=368
