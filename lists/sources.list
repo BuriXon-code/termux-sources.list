@@ -244,7 +244,6 @@ deb https://mirror.nju.edu.cn/termux/apt/termux-main stable main
 deb https://ftp.icm.edu.pl/pub/Linux/dist/termux/termux-root root stable
 deb https://ftp.icm.edu.pl/pub/Linux/dist/termux/termux-main stable main
 deb https://www.gioyous.it/mirror.php/packages.termux.dev/apt/termux-main-21 stable main
-deb https://repository.su/termux/termux-main stable main
 deb https://mirror.rinarin.dev/termux/termux-main stable main
 deb https://mirrors.nju.edu.cn/termux/apt/termux-main stable main
 deb https://mirrors.krnk.org/apt/termux/termux-x11 x11 main
