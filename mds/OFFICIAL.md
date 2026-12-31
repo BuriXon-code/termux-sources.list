@@ -1,6 +1,6 @@
 # Official mirrors
 
-Total: 160
+Total: 158
 
 - `deb https://packages.termux.dev/apt/termux-main stable main`
 - `deb https://packages.termux.dev/apt/termux-root root stable`
@@ -18,7 +18,6 @@ Total: 160
 - `deb https://mirrors.in.sahilister.net/termux/termux-main stable main`
 - `deb https://mirrors.in.sahilister.net/termux/termux-root root stable`
 - `deb https://mirrors.in.sahilister.net/termux/termux-x11 x11 main`
-- `deb https://mirrors.nguyenhoang.cloud/termux/termux-main stable main`
 - `deb https://mirrors.nguyenhoang.cloud/termux/termux-root root stable`
 - `deb https://mirrors.nguyenhoang.cloud/termux/termux-x11 x11 main`
 - `deb https://mirrors.ravidwivedi.in/termux/termux-main stable main`
@@ -90,7 +89,6 @@ Total: 160
 - `deb https://mirrors.middlendian.com/termux/termux-x11 x11 main`
 - `deb https://termux.niranjan.co/termux-x11 x11 main`
 - `deb https://mirror.nyist.edu.cn/termux/apt/termux-main stable main`
-- `deb https://mirror.autkin.net/termux/termux-main stable main`
 - `deb http://mirror.mephi.ru/termux/termux-root root stable`
 - `deb http://mirror.mephi.ru/termux/termux-main stable main`
 - `deb https://mirror.autkin.net/termux/termux-x11 x11 main`

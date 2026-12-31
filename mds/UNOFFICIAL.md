@@ -1,6 +1,6 @@
 # Unofficial mirrors
 
-Total: 93
+Total: 92
 
 - `deb https://www.gioyous.it/mirror.php/packages.termux.dev/apt/termux-root root stable`
 - `deb https://www.gioyous.it/mirror.php/packages.termux.dev/apt/termux-games games main`
@@ -72,7 +72,6 @@ Total: 93
 - `deb https://tur.kcubeterm.com tur-packages tur tur-on-device tur-continuous tur-multilib tur-hacking`
 - `deb https://mirror.bgp.rodeo/termux/termux-main stable main`
 - `deb https://linux.domainesia.com/applications/termux/termux-main-21 stable main`
-- `deb https://mirror.ufscar.br/termux/termux-main-21 stable main`
 - `deb https://mirrors.ustc.edu.cn/termux/termux-main-21 stable main`
 - `deb https://mirror.rinarin.dev/termux/termux-main-21 stable main`
 - `deb https://mirrors.sustech.edu.cn/termux/termux-packages-24 stable main`
