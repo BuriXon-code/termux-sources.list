@@ -13,6 +13,23 @@ Detailed information can be found below (newer first):
 
 ---
 
+## 2026-12-31 03:30:09 RANDOM
+
++ random-check selected=5 of total=368
+
++ URLs:
+
+		deb https://gnlug.org/pub/termux/termux-x11 x11 main
+		deb https://mirrors.cbrx.io/apt/termux/termux-main stable main
+		deb https://termux.danyael.xyz/termux/termux-main-21 stable main
+		deb https://mirror.polido.pt/termux/termux-main stable main
+		deb http://mirror.mephi.ru/termux/termux-root root stable
+
++ write : all=254 official=158 unofficial=94 science=7 games=7 unstable=7 glibc=3 x11=69 root=70 mode=random
+
++ commit
+
+
 ## 2026-12-31 03:00:07 RANDOM
 
 + random-check selected=5 of total=368
