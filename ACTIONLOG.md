@@ -13,6 +13,23 @@ Detailed information can be found below (newer first):
 
 ---
 
+## 2027-01-02 03:30:03 RANDOM
+
++ random-check selected=5 of total=368
+
++ URLs:
+
+		deb https://packages.nscdn.top/termux-root root stable
+		deb https://termux.niranjan.co/termux-main stable main
+		deb https://nl.mirror.flokinet.net/termux/termux-main stable main
+		deb https://mirrors.wale.id.au/termux/termux-x11 x11 main
+		deb https://mirrors.bfsu.edu.cn/termux/apt/termux-main stable main
+
++ write : all=253 official=159 unofficial=93 science=7 games=7 unstable=7 glibc=3 x11=70 root=70 mode=random
+
++ commit
+
+
 ## 2027-01-02 03:00:03 RANDOM
 
 + random-check selected=5 of total=368
