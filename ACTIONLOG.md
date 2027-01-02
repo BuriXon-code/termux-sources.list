@@ -13,6 +13,23 @@ Detailed information can be found below (newer first):
 
 ---
 
+## 2027-01-02 08:30:07 RANDOM
+
++ random-check selected=5 of total=368
+
++ URLs:
+
+		deb https://gnlug.org/pub/termux/termux-main stable main
+		deb https://mirror.sunred.org/termux/termux-main stable main
+		deb https://ftp.fau.de/termux/termux-main-21 stable main
+		deb https://mirror.jeonnam.school/termux/termux-root root stable
+		deb https://cdn.lumito.net/termux/termux-main stable main
+
++ write : all=254 official=160 unofficial=93 science=7 games=7 unstable=7 glibc=3 x11=70 root=70 mode=random
+
++ commit
+
+
 ## 2027-01-02 08:05:02 PUSH
 
 + push
