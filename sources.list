@@ -251,3 +251,4 @@ deb https://mirror.autkin.net/termux/termux-main stable main
 deb https://mirror.ordunet.ge/termux/termux-root root stable
 deb https://mirror.ufscar.br/termux/termux-main stable main
 deb https://mirrors.cqupt.edu.cn/termux/termux-root root stable
+deb https://mirrors.krnk.org/apt/termux/termux-main stable main
