@@ -13,6 +13,23 @@ Detailed information can be found below (newer first):
 
 ---
 
+## 2027-01-02 18:00:05 RANDOM
+
++ random-check selected=5 of total=368
+
++ URLs:
+
+		deb https://mirror.bgp.rodeo/termux/termux-main-21 stable main
+		deb https://mirror.sunred.org/termux/termux-main stable main
+		deb https://linux.domainesia.com/applications/termux/termux-root root stable
+		deb https://ftp.icm.edu.pl/pub/Linux/dist/termux/termux-x11 x11 main
+		deb https://mirror.fouadd.dev/termux stable main
+
++ write : all=255 official=161 unofficial=93 science=7 games=7 unstable=7 glibc=3 x11=70 root=71 mode=random
+
++ commit
+
+
 ## 2027-01-02 17:30:05 RANDOM
 
 + random-check selected=5 of total=368
