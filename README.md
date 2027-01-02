@@ -55,14 +55,14 @@ apt update
 <!-- START-COUNT-HERE -->  
 ## Mirror Count
 
-- All mirrors: 255
-- Official mirrors: 161
+- All mirrors: 254
+- Official mirrors: 160
 - Unofficial mirrors: 93
 - Science mirrors: 7
 - Games mirrors: 7
 - Unstable mirrors: 7
 - Glibc mirrors: 3
-- X11 mirrors: 70
+- X11 mirrors: 69
 - Root mirrors: 71
 
 > [!WARNING]  
@@ -106,7 +106,7 @@ apt update
 - [ACTIONLOG.md](./ACTIONLOG.md) - Change/check history log
 - [CHECKLOG.md](./CHECKLOG.md) - Check log
 
-Last updated: 2027-01-02 18:00:17
+Last updated: 2027-01-02 18:30:51
 <!-- STOP-COUNT-HERE -->
 
 If you run/have your own mirror/repository and would like to be on this list, please make a PR by signing up to unofficial.list or write to me: **support@burixon.dev**  
