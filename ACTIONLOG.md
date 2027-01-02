@@ -13,6 +13,23 @@ Detailed information can be found below (newer first):
 
 ---
 
+## 2027-01-02 02:00:03 RANDOM
+
++ random-check selected=5 of total=368
+
++ URLs:
+
+		deb https://mirror.sng.sg/termux-x11 x11 main
+		deb https://mirrors.pku.edu.cn/termux/termux-main stable main
+		deb https://mirror.leitecastro.com/termux/termux-main stable main
+		deb https://mirror.mwt.me/termux/root root stable
+		deb https://mirror.rabisu.com/mirrors/termux/apt/termux-science science main
+
++ write : all=253 official=159 unofficial=93 science=7 games=7 unstable=7 glibc=3 x11=70 root=70 mode=random
+
++ commit
+
+
 ## 2027-01-02 01:30:04 RANDOM
 
 + random-check selected=5 of total=368
